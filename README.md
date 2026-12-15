@@ -9,9 +9,6 @@ Repositorio de trazabilidad ágil, documentación técnica, pruebas automatizada
 
 ## Equipo y Asignación de Usuarios (4 Integrantes)
 1. **Dany Muriel Herencia** (`@dany-muriel-herencia`) — *Analista y Developer Frontend* (Admin / Owner)
-2. **Willian Arturo Salazar Quispe** — *Developer Backend* (Write / Maintainer)
-3. **Jhon Andrioly Zenteno Sosa** — *QA y Analista* (Write)
-4. **Adrian Eliel Socualaya Feliciano** — *Code Reviewer / DevOps* (Maintain)
 
 ## Estructura del Repositorio
 * `.github/` — Plantillas de Issues, Pull Requests y workflows de GitHub Actions (`ci.yml`, `gherkin-tests.yml`).
