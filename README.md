@@ -7,7 +7,7 @@ Repositorio de trazabilidad ágil, documentación técnica, pruebas automatizada
 * **Carrera Profesional:** Ingeniería en Informática y Sistemas
 * **Facultad:** Ingeniería
 
-## Equipo y Asignación de Usuarios (4 Integrantes)
+## Equipo y Asignación de Usuarios (1 integrante)
 1. **Dany Muriel Herencia** (`@dany-muriel-herencia`) — *Analista y Developer Frontend* (Admin / Owner)
 
 ## Estructura del Repositorio
