@@ -1,0 +1,26 @@
+name: Tarea Técnica (Task)
+description: Crear una tarea técnica asociada a una Historia de Usuario
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: input
+    id: hu_ref
+    attributes:
+      label: Historia de Usuario relacionada
+      placeholder: "Ej: HU-001"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción técnica
+      placeholder: Detalla la implementación o prueba a realizar
+    validations:
+      required: true
+  - type: input
+    id: estimate
+    attributes:
+      label: Estimación en horas
+      placeholder: "Ej: 4h"
+    validations:
+      required: true
